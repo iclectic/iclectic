@@ -282,13 +282,20 @@ If you would like to speak, host or sponsor, please get in touch. First-time spe
 
 ## Speaking and writing
 
+I speak about state in Flutter because it is where many applications quietly become difficult to change.
+
+**State Boundaries in Flutter: A Live Refactor from setState to Maintainable Architecture**<br>
+{dev.talk}, Bournemouth University, 16 December 2026 · [Event page](https://devdottalk.uk/2026-december-location-info.html) · [Organisers' write-up](https://www.linkedin.com/posts/dev-talk_just-before-all-the-festivities-kicked-off-activity-7543309769558765568-ZaYi)
+
+Presented with Oluwabukunmi Rufus. A live refactor that shows how choosing the right boundaries for state makes a Flutter application easier to understand and maintain.
+
 **State Without the Headache: Three Boundaries Every Flutter App Needs**<br>
-Leeds Mobile, 22 October 2026
+Leeds Mobile, 22 October 2026 · [Event page](https://www.meetup.com/leeds-mobile/events/316430589/)
 
 The talk asks three questions of any piece of state. Who owns it? Who can reach it? Who needs to know when it changes? The [demonstration repository](https://github.com/iclectic/state-without-the-headache-demo) answers them across four branches, with a counter on every widget so that the audience can watch the rebuilds happen.
 
 **Avoiding Headaches with State in Flutter**<br>
-Flutter Birmingham, presented with a co-organiser · [Slides and demonstration](https://github.com/iclectic/State-Layers-Demo)
+Flutter Birmingham, presented with Oluwabukunmi Rufus · [Slides and demonstration](https://github.com/iclectic/State-Layers-Demo)
 
 **Applying Normative Ethical Theories to AI Decision-Making: Balancing Harms, Benefits, and Designer Responsibilities**<br>
 Research paper, 2026 · [Read it on SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6153030)
