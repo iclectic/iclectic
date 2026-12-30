@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 210" width="560" height="210" role="img" aria-label="Four commuters sharing a route, with a backup standing by">
+<title>Four commuters sharing a route, with a backup standing by</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0F1122"/><stop offset="1" stop-color="#191634"/></linearGradient>
+<radialGradient id="gv"><stop stop-color="#A594FF" stop-opacity="0.26"/><stop offset="1" stop-color="#A594FF" stop-opacity="0"/></radialGradient>
+<radialGradient id="gt"><stop stop-color="#4FD8C8" stop-opacity="0.26"/><stop offset="1" stop-color="#4FD8C8" stop-opacity="0"/></radialGradient>
+<radialGradient id="gc"><stop stop-color="#FF8F85" stop-opacity="0.26"/><stop offset="1" stop-color="#FF8F85" stop-opacity="0"/></radialGradient>
+<clipPath id="card"><rect width="560" height="210" rx="22"/></clipPath>
+</defs>
+<style>
+.drift-a{animation:da 18s ease-in-out infinite alternate}
+.drift-b{animation:db 22s ease-in-out infinite alternate}
+@keyframes da{to{transform:translate(56px,25px)}}
+@keyframes db{to{transform:translate(-67px,-21px)}}
+.ring{animation:ring 26s linear infinite;transform-origin:280px 105px}@keyframes ring{to{transform:rotate(360deg)}}
+.cover{animation:cover 5s ease-in-out infinite}@keyframes cover{0%,30%{opacity:.25}55%,85%{opacity:1}100%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#card)">
+<rect width="560" height="210" fill="url(#bg)"/>
+<ellipse class="drift-a" cx="101" cy="21" rx="202" ry="147" fill="url(#gv)"/>
+<ellipse class="drift-b" cx="470" cy="193" rx="202" ry="147" fill="url(#gt)"/>
+<ellipse class="drift-a" cx="403" cy="0" rx="134" ry="105" fill="url(#gc)"/>
+<circle cx="280" cy="105" r="66" fill="none" stroke="#454870" stroke-width="3" stroke-dasharray="6 9"/><g class="ring"><circle cx="346.0" cy="105.0" r="15" fill="#A594FF" stroke="#0F1122" stroke-width="4"/><circle cx="280.0" cy="171.0" r="15" fill="#4FD8C8" stroke="#0F1122" stroke-width="4"/><circle cx="214.0" cy="105.0" r="15" fill="#F5BE5B" stroke="#0F1122" stroke-width="4"/><circle cx="280.0" cy="39.0" r="15" fill="#FF8F85" stroke="#0F1122" stroke-width="4"/></g><rect x="250" y="84" width="60" height="42" rx="10" fill="#1B1D36" stroke="#F3F2FC" stroke-width="3"/><circle cx="264" cy="128" r="6" fill="#F3F2FC"/><circle cx="296" cy="128" r="6" fill="#F3F2FC"/><path d="M258 104h44" stroke="#F3F2FC" stroke-width="3"/><g class="cover"><circle cx="430" cy="105" r="15" fill="none" stroke="#4FD8C8" stroke-width="3" stroke-dasharray="5 5"/><line x1="362" y1="105" x2="404" y2="105" stroke="#4FD8C8" stroke-width="3" stroke-linecap="round" stroke-dasharray="9 9"/></g>
+</g>
+<rect x="1" y="1" width="558" height="208" rx="21" fill="none" stroke="#454870" stroke-width="1.5"/>
+</svg>

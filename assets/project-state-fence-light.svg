@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 210" width="1000" height="210" role="img" aria-label="A valid transition passes through a fence while an invalid one is turned back">
+<title>A valid transition passes through a fence while an invalid one is turned back</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FAF9FE"/><stop offset="1" stop-color="#EFECFB"/></linearGradient>
+<radialGradient id="gv"><stop stop-color="#5B3FD6" stop-opacity="0.20"/><stop offset="1" stop-color="#5B3FD6" stop-opacity="0"/></radialGradient>
+<radialGradient id="gt"><stop stop-color="#0B7A75" stop-opacity="0.20"/><stop offset="1" stop-color="#0B7A75" stop-opacity="0"/></radialGradient>
+<radialGradient id="gc"><stop stop-color="#C2413A" stop-opacity="0.20"/><stop offset="1" stop-color="#C2413A" stop-opacity="0"/></radialGradient>
+<clipPath id="card"><rect width="1000" height="210" rx="22"/></clipPath>
+</defs>
+<style>
+.drift-a{animation:da 18s ease-in-out infinite alternate}
+.drift-b{animation:db 22s ease-in-out infinite alternate}
+@keyframes da{to{transform:translate(100px,25px)}}
+@keyframes db{to{transform:translate(-120px,-21px)}}
+.go{animation:go 6s ease-in-out infinite}.no{animation:no 6s ease-in-out infinite}
+@keyframes go{0%,5%{transform:translateX(0)}45%,90%{transform:translateX(290px);opacity:1}100%{transform:translateX(290px);opacity:0}}
+@keyframes no{0%,20%{transform:translateX(0)}42%{transform:translateX(118px)}50%{transform:translateX(98px)}80%,100%{transform:translateX(98px);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#card)">
+<rect width="1000" height="210" fill="url(#bg)"/>
+<ellipse class="drift-a" cx="180" cy="21" rx="360" ry="147" fill="url(#gv)"/>
+<ellipse class="drift-b" cx="840" cy="193" rx="360" ry="147" fill="url(#gt)"/>
+<ellipse class="drift-a" cx="720" cy="0" rx="240" ry="105" fill="url(#gc)"/>
+<g transform="translate(220 0)"><line x1="126" y1="90" x2="434" y2="90" stroke="#CBC6E3" stroke-width="3" stroke-linecap="round"/><line x1="126" y1="142" x2="250" y2="142" stroke="#CBC6E3" stroke-width="3" stroke-linecap="round" stroke-dasharray="9 9"/><rect x="262" y="42" width="12" height="26" rx="6" fill="#5B3FD6"/><rect x="262" y="112" width="12" height="60" rx="6" fill="#5B3FD6"/><rect x="286" y="42" width="12" height="26" rx="6" fill="#5B3FD6"/><rect x="286" y="112" width="12" height="60" rx="6" fill="#5B3FD6"/><circle class="go" cx="134" cy="90" r="13" fill="#0B7A75"/><circle class="no" cx="134" cy="142" r="13" fill="#C2413A"/></g>
+</g>
+<rect x="1" y="1" width="998" height="208" rx="21" fill="none" stroke="#CBC6E3" stroke-width="1.5"/>
+</svg>

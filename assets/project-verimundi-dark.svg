@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 210" width="560" height="210" role="img" aria-label="A globe with stories surfacing in different regions">
+<title>A globe with stories surfacing in different regions</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0F1122"/><stop offset="1" stop-color="#191634"/></linearGradient>
+<radialGradient id="gv"><stop stop-color="#A594FF" stop-opacity="0.26"/><stop offset="1" stop-color="#A594FF" stop-opacity="0"/></radialGradient>
+<radialGradient id="gt"><stop stop-color="#4FD8C8" stop-opacity="0.26"/><stop offset="1" stop-color="#4FD8C8" stop-opacity="0"/></radialGradient>
+<radialGradient id="gc"><stop stop-color="#FF8F85" stop-opacity="0.26"/><stop offset="1" stop-color="#FF8F85" stop-opacity="0"/></radialGradient>
+<clipPath id="card"><rect width="560" height="210" rx="22"/></clipPath>
+</defs>
+<style>
+.drift-a{animation:da 18s ease-in-out infinite alternate}
+.drift-b{animation:db 22s ease-in-out infinite alternate}
+@keyframes da{to{transform:translate(56px,25px)}}
+@keyframes db{to{transform:translate(-67px,-21px)}}
+.ping{animation:ping 4.5s ease-out infinite;transform-box:fill-box;transform-origin:center}.q1{animation-delay:1.4s}.q2{animation-delay:2.8s}
+@keyframes ping{0%{transform:scale(.4);opacity:.9}70%,100%{transform:scale(2.4);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#card)">
+<rect width="560" height="210" fill="url(#bg)"/>
+<ellipse class="drift-a" cx="101" cy="21" rx="202" ry="147" fill="url(#gv)"/>
+<ellipse class="drift-b" cx="470" cy="193" rx="202" ry="147" fill="url(#gt)"/>
+<ellipse class="drift-a" cx="403" cy="0" rx="134" ry="105" fill="url(#gc)"/>
+<circle cx="280" cy="105" r="76" fill="#1B1D36" stroke="#A594FF" stroke-width="3"/><g fill="none" stroke="#454870" stroke-width="2.5"><ellipse cx="280" cy="105" rx="34" ry="76"/><path d="M204 105h152M215 66q65 22 130 0M215 144q65-22 130 0"/></g><circle class="ping q0" cx="248" cy="82" r="13" fill="#FF8F85"/><circle cx="248" cy="82" r="7" fill="#FF8F85"/><circle class="ping q1" cx="318" cy="98" r="13" fill="#4FD8C8"/><circle cx="318" cy="98" r="7" fill="#4FD8C8"/><circle class="ping q2" cx="276" cy="146" r="13" fill="#F5BE5B"/><circle cx="276" cy="146" r="7" fill="#F5BE5B"/>
+</g>
+<rect x="1" y="1" width="558" height="208" rx="21" fill="none" stroke="#454870" stroke-width="1.5"/>
+</svg>

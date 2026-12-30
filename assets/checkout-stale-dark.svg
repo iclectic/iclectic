@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-label="Checkout state machine. Ignored: stale response. The checkout is now submitting.">
+<title>Checkout state machine. Ignored: stale response. The checkout is now submitting.</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0F1122"/><stop offset="1" stop-color="#191634"/></linearGradient>
+<radialGradient id="gv"><stop stop-color="#A594FF" stop-opacity="0.26"/><stop offset="1" stop-color="#A594FF" stop-opacity="0"/></radialGradient>
+<radialGradient id="gt"><stop stop-color="#4FD8C8" stop-opacity="0.26"/><stop offset="1" stop-color="#4FD8C8" stop-opacity="0"/></radialGradient>
+<radialGradient id="gc"><stop stop-color="#FF8F85" stop-opacity="0.26"/><stop offset="1" stop-color="#FF8F85" stop-opacity="0"/></radialGradient>
+<clipPath id="card"><rect width="1000" height="300" rx="24"/></clipPath>
+</defs>
+<style>
+.drift-a{animation:da 18s ease-in-out infinite alternate}
+.drift-b{animation:db 22s ease-in-out infinite alternate}
+@keyframes da{to{transform:translate(100px,36px)}}
+@keyframes db{to{transform:translate(-120px,-30px)}}
+.halo{animation:halo 3.4s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes halo{0%{transform:scale(1);opacity:.55}80%,100%{transform:scale(1.16,1.5);opacity:0}}
+.nudge{animation:nudge 3.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes nudge{0%,100%{transform:scale(1)}50%{transform:scale(1.15)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#card)">
+<rect width="1000" height="300" fill="url(#bg)"/>
+<ellipse class="drift-a" cx="180" cy="30" rx="360" ry="210" fill="url(#gv)"/>
+<ellipse class="drift-b" cx="840" cy="276" rx="360" ry="210" fill="url(#gt)"/>
+<ellipse class="drift-a" cx="720" cy="0" rx="240" ry="150" fill="url(#gc)"/>
+<line x1="235" y1="150" x2="402" y2="150" stroke="#454870" stroke-width="3" stroke-linecap="round"/><line x1="598" y1="132" x2="772" y2="86" stroke="#454870" stroke-width="3" stroke-linecap="round"/><line x1="598" y1="168" x2="772" y2="214" stroke="#454870" stroke-width="3" stroke-linecap="round"/><path d="M598 132L772 86" stroke="#FF8F85" stroke-width="4" stroke-dasharray="10 10"/><g class="nudge"><circle cx="685" cy="109" r="18.7" fill="#1B1D36" stroke="#FF8F85" stroke-width="3"/><path d="M677.3 101.3l15.399999999999999 15.399999999999999m0 -15.399999999999999l-15.399999999999999 15.399999999999999" stroke="#FF8F85" stroke-width="3.5" stroke-linecap="round"/></g><rect class="halo" x="405" y="116" width="190" height="68" rx="34" fill="#F5BE5B"/><rect x="84.0" y="117.0" width="152" height="66" rx="33.0" fill="#1B1D36" stroke="#A594FF" stroke-width="3"/><text x="160" y="158.75" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="25" font-weight="600" fill="#F3F2FC" text-anchor="middle" >idle</text><rect x="405.0" y="117.0" width="190" height="66" rx="33.0" fill="#F5BE5B" stroke="#F5BE5B" stroke-width="3"/><text x="500" y="158.75" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="25" font-weight="600" fill="#1B1D36" text-anchor="middle" >submitting</text><rect x="774.0" y="39.0" width="152" height="66" rx="33.0" fill="#1B1D36" stroke="#4FD8C8" stroke-width="3"/><text x="850" y="80.75" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="25" font-weight="600" fill="#F3F2FC" text-anchor="middle" >paid</text><rect x="774.0" y="195.0" width="152" height="66" rx="33.0" fill="#1B1D36" stroke="#FF8F85" stroke-width="3"/><text x="850" y="236.75" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="25" font-weight="600" fill="#F3F2FC" text-anchor="middle" >failed</text><text x="40" y="272" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="650" fill="#FF8F85" text-anchor="start" >Ignored: stale response</text>
+</g>
+<rect x="1" y="1" width="998" height="298" rx="23" fill="none" stroke="#454870" stroke-width="1.5"/>
+</svg>
