@@ -272,10 +272,10 @@ I help to run three developer communities in Birmingham. Much of the work is inv
 **Flutter Birmingham** has grown from about 70 members to more than 200 during my time as organiser. I plan events with two co-organisers, recruit speakers and build relationships with sponsors and hosts.<br>
 [Website](https://www.flutterbirmingham.co.uk/) · [Meetup](https://www.meetup.com/flutter-birmingham/) · [LinkedIn](https://www.linkedin.com/company/flutter-brum/)
 
-**Golang Birmingham** brings people together around Go and the wider craft of software engineering. As one of its organisers, I work on speakers, sponsorship and event planning.<br>
+**Golang Birmingham** brings more than 500 members together around Go and the wider craft of software engineering. As one of its organisers, I work on speakers, sponsorship and event planning.<br>
 [Website](https://golangbirmingham.org/) · [Meetup](https://www.meetup.com/golang-birmingham/)
 
-**Brum.js** has been inactive since 2023, and I have taken on the work of bringing it back. I am talking to venues and sponsors now, with events planned to resume in 2027.<br>
+**Brum.js** is an established group with about 1,600 members on Meetup. It has been inactive since 2023, and I have taken on the work of bringing it back. I am talking to venues and sponsors now, with events planned to resume in 2027.<br>
 [Meetup](https://www.meetup.com/brum_js/)
 
 If you would like to speak, host or sponsor, I would be glad to hear from you. First-time speakers are especially welcome.
