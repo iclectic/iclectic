@@ -29,7 +29,7 @@ The problems that hold my attention are the ones that pass a demonstration and f
 <!-- Update this section when priorities change, then change the date below. -->
 
 - **Building** the StateFence companion packages, and tools that make Flutter behaviour visible.
-- **Organising** Flutter Birmingham and Golang Birmingham, while preparing Brum.js for a return in 2027.
+- **Organising** Flutter Birmingham, Golang Birmingham and Brum.js, with the 2027 programme in preparation.
 - **Studying** Go, Rust, systems programming and software performance.
 - **Testing** how far artificial intelligence agents can maintain a repository when the boundaries are strict.
 - **Preparing** further talks and articles on state and application correctness.
@@ -263,22 +263,22 @@ Contributing to a project that other people maintain is a useful discipline. The
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/communities-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="assets/communities-light.svg">
-<img alt="Three overlapping circles for Flutter Birmingham, Golang Birmingham and Brum.js. The Brum.js circle is dashed because the community is being revived." src="assets/communities-light.svg" width="100%">
+<img alt="Three overlapping circles for Flutter Birmingham, Golang Birmingham and Brum.js." src="assets/communities-light.svg" width="100%">
 </picture>
 </p>
 
-I help to run three developer communities in Birmingham. Much of the work is invisible when it goes well: finding a speaker, securing a room, looking after a sponsor, and making sure that somebody who arrives alone has a person to talk to.
+I am the main organiser of three developer communities in Birmingham. I set the direction, plan the events, recruit and coordinate the speakers, and build the relationships with sponsors and venues that keep each group going.
 
-**Flutter Birmingham** has grown from about 70 members to more than 200 during my time as organiser. I plan events with two co-organisers, recruit speakers and build relationships with sponsors and hosts.<br>
+**Flutter Birmingham** has grown from about 70 members to more than 200 under my organisation. I lead a team of three organisers, shape the programme and bring in the speakers, sponsors and hosts behind each event.<br>
 [Website](https://www.flutterbirmingham.co.uk/) · [Meetup](https://www.meetup.com/flutter-birmingham/) · [LinkedIn](https://www.linkedin.com/company/flutter-brum/)
 
-**Golang Birmingham** brings more than 500 members together around Go and the wider craft of software engineering. As one of its organisers, I work on speakers, sponsorship and event planning.<br>
+**Golang Birmingham** brings more than 500 members together around Go and the wider craft of software engineering. I organise its events from the first conversation with a speaker to the evening itself, and I manage its sponsorship and partnerships.<br>
 [Website](https://golangbirmingham.org/) · [Meetup](https://www.meetup.com/golang-birmingham/)
 
-**Brum.js** is an established group with about 1,600 members on Meetup. It has been inactive since 2023, and I have taken on the work of bringing it back. I am talking to venues and sponsors now, with events planned to resume in 2027.<br>
+**Brum.js** is an established JavaScript community with about 1,600 members on Meetup. I am its organiser and coordinator, responsible for its strategy, venues and sponsors. Its next events are planned for 2027.<br>
 [Meetup](https://www.meetup.com/brum_js/)
 
-If you would like to speak, host or sponsor, I would be glad to hear from you. First-time speakers are especially welcome.
+If you would like to speak, host or sponsor, please get in touch. First-time speakers are especially welcome.
 
 ## Speaking and writing
 
