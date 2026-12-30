@@ -251,13 +251,12 @@ def communities(t):
     css = '''.breathe{animation:br 7s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
 .k1{animation-delay:-2s}.k2{animation-delay:-4s}@keyframes br{from{transform:scale(.97)}to{transform:scale(1.03)}}'''
     b = ""
-    data = ((380, "violet", "Flutter", "Birmingham"), (600, "teal", "Golang", "Birmingham"), (820, "amber", "Brum.js", "reviving"))
+    data = ((380, "violet", "Flutter", "Birmingham"), (600, "teal", "Golang", "Birmingham"), (820, "amber", "Brum.js", "Birmingham"))
     for i, (x, c, _, _) in enumerate(data):
-        dash = ' stroke-dasharray="12 10"' if i == 2 else ""
-        b += f'<circle class="breathe k{i}" cx="{x}" cy="150" r="122" fill="{t[c]}" fill-opacity=".14" stroke="{t[c]}" stroke-width="4"{dash}/>'
+        b += f'<circle class="breathe k{i}" cx="{x}" cy="150" r="122" fill="{t[c]}" fill-opacity=".14" stroke="{t[c]}" stroke-width="4"/>'
     for x, c, one, two in data:
         b += text(x, 148, one, 33, t["ink"], 700, "middle") + text(x, 182, two, 23, t[c], 600, "middle")
-    return svg(1200, 300, "Three overlapping Birmingham communities: Flutter Birmingham, Golang Birmingham and Brum.js, which is being revived", b, t, css, 26)
+    return svg(1200, 300, "Three overlapping Birmingham communities: Flutter Birmingham, Golang Birmingham and Brum.js", b, t, css, 26)
 
 
 # Checkout game -------------------------------------------------------------
