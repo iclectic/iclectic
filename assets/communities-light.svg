@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Three overlapping Birmingham communities: Flutter Birmingham, Golang Birmingham and Brum.js, which is being revived">
+<title>Three overlapping Birmingham communities: Flutter Birmingham, Golang Birmingham and Brum.js, which is being revived</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FAF9FE"/><stop offset="1" stop-color="#EFECFB"/></linearGradient>
+<radialGradient id="gv"><stop stop-color="#5B3FD6" stop-opacity="0.20"/><stop offset="1" stop-color="#5B3FD6" stop-opacity="0"/></radialGradient>
+<radialGradient id="gt"><stop stop-color="#0B7A75" stop-opacity="0.20"/><stop offset="1" stop-color="#0B7A75" stop-opacity="0"/></radialGradient>
+<radialGradient id="gc"><stop stop-color="#C2413A" stop-opacity="0.20"/><stop offset="1" stop-color="#C2413A" stop-opacity="0"/></radialGradient>
+<clipPath id="card"><rect width="1200" height="300" rx="26"/></clipPath>
+</defs>
+<style>
+.drift-a{animation:da 18s ease-in-out infinite alternate}
+.drift-b{animation:db 22s ease-in-out infinite alternate}
+@keyframes da{to{transform:translate(120px,36px)}}
+@keyframes db{to{transform:translate(-144px,-30px)}}
+.breathe{animation:br 7s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+.k1{animation-delay:-2s}.k2{animation-delay:-4s}@keyframes br{from{transform:scale(.97)}to{transform:scale(1.03)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#card)">
+<rect width="1200" height="300" fill="url(#bg)"/>
+<ellipse class="drift-a" cx="216" cy="30" rx="432" ry="210" fill="url(#gv)"/>
+<ellipse class="drift-b" cx="1008" cy="276" rx="432" ry="210" fill="url(#gt)"/>
+<ellipse class="drift-a" cx="864" cy="0" rx="288" ry="150" fill="url(#gc)"/>
+<circle class="breathe k0" cx="380" cy="150" r="122" fill="#5B3FD6" fill-opacity=".14" stroke="#5B3FD6" stroke-width="4"/><circle class="breathe k1" cx="600" cy="150" r="122" fill="#0B7A75" fill-opacity=".14" stroke="#0B7A75" stroke-width="4"/><circle class="breathe k2" cx="820" cy="150" r="122" fill="#9A5B00" fill-opacity=".14" stroke="#9A5B00" stroke-width="4" stroke-dasharray="12 10"/><text x="380" y="148" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="33" font-weight="700" fill="#17172B" text-anchor="middle" >Flutter</text><text x="380" y="182" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="600" fill="#5B3FD6" text-anchor="middle" >Birmingham</text><text x="600" y="148" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="33" font-weight="700" fill="#17172B" text-anchor="middle" >Golang</text><text x="600" y="182" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="600" fill="#0B7A75" text-anchor="middle" >Birmingham</text><text x="820" y="148" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="33" font-weight="700" fill="#17172B" text-anchor="middle" >Brum.js</text><text x="820" y="182" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="600" fill="#9A5B00" text-anchor="middle" >reviving</text>
+</g>
+<rect x="1" y="1" width="1198" height="298" rx="25" fill="none" stroke="#CBC6E3" stroke-width="1.5"/>
+</svg>

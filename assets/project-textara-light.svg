@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 210" width="560" height="210" role="img" aria-label="Highlights in two separate books joined by a thread">
+<title>Highlights in two separate books joined by a thread</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FAF9FE"/><stop offset="1" stop-color="#EFECFB"/></linearGradient>
+<radialGradient id="gv"><stop stop-color="#5B3FD6" stop-opacity="0.20"/><stop offset="1" stop-color="#5B3FD6" stop-opacity="0"/></radialGradient>
+<radialGradient id="gt"><stop stop-color="#0B7A75" stop-opacity="0.20"/><stop offset="1" stop-color="#0B7A75" stop-opacity="0"/></radialGradient>
+<radialGradient id="gc"><stop stop-color="#C2413A" stop-opacity="0.20"/><stop offset="1" stop-color="#C2413A" stop-opacity="0"/></radialGradient>
+<clipPath id="card"><rect width="560" height="210" rx="22"/></clipPath>
+</defs>
+<style>
+.drift-a{animation:da 18s ease-in-out infinite alternate}
+.drift-b{animation:db 22s ease-in-out infinite alternate}
+@keyframes da{to{transform:translate(56px,25px)}}
+@keyframes db{to{transform:translate(-67px,-21px)}}
+.mark{animation:mark 7s ease-in-out infinite both;transform-origin:124px 0}.m2{transform-origin:318px 0;animation-delay:.9s}
+.thread{stroke-dasharray:240;animation:thread 7s ease-in-out infinite}
+@keyframes mark{0%{transform:scaleX(0)}22%,90%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+@keyframes thread{0%,34%{stroke-dashoffset:240}58%,90%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#card)">
+<rect width="560" height="210" fill="url(#bg)"/>
+<ellipse class="drift-a" cx="101" cy="21" rx="202" ry="147" fill="url(#gv)"/>
+<ellipse class="drift-b" cx="470" cy="193" rx="202" ry="147" fill="url(#gt)"/>
+<ellipse class="drift-a" cx="403" cy="0" rx="134" ry="105" fill="url(#gc)"/>
+<rect x="104" y="34" width="158" height="146" rx="10" fill="#FFFFFF" stroke="#CBC6E3" stroke-width="2"/><rect x="124" y="56" width="112" height="7" rx="3.5" fill="#CBC6E3"/><rect x="124" y="78" width="118" height="7" rx="3.5" fill="#CBC6E3"/><rect x="124" y="100" width="96" height="7" rx="3.5" fill="#CBC6E3"/><rect x="124" y="122" width="118" height="7" rx="3.5" fill="#CBC6E3"/><rect x="124" y="144" width="74" height="7" rx="3.5" fill="#CBC6E3"/><rect x="298" y="34" width="158" height="146" rx="10" fill="#FFFFFF" stroke="#CBC6E3" stroke-width="2"/><rect x="318" y="56" width="112" height="7" rx="3.5" fill="#CBC6E3"/><rect x="318" y="78" width="118" height="7" rx="3.5" fill="#CBC6E3"/><rect x="318" y="100" width="96" height="7" rx="3.5" fill="#CBC6E3"/><rect x="318" y="122" width="118" height="7" rx="3.5" fill="#CBC6E3"/><rect x="318" y="144" width="74" height="7" rx="3.5" fill="#CBC6E3"/><rect class="mark" x="124" y="73" width="118" height="17" rx="5" fill="#9A5B00" fill-opacity=".75"/><rect class="mark m2" x="318" y="117" width="118" height="17" rx="5" fill="#9A5B00" fill-opacity=".75"/><path class="thread" d="M242 82C285 82 276 126 318 126" fill="none" stroke="#5B3FD6" stroke-width="4" stroke-linecap="round"/>
+</g>
+<rect x="1" y="1" width="558" height="208" rx="21" fill="none" stroke="#CBC6E3" stroke-width="1.5"/>
+</svg>

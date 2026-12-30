@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Ibim Braide: software engineer, open-source contributor and developer community organiser">
+<title>Ibim Braide: software engineer, open-source contributor and developer community organiser</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FAF9FE"/><stop offset="1" stop-color="#EFECFB"/></linearGradient>
+<radialGradient id="gv"><stop stop-color="#5B3FD6" stop-opacity="0.20"/><stop offset="1" stop-color="#5B3FD6" stop-opacity="0"/></radialGradient>
+<radialGradient id="gt"><stop stop-color="#0B7A75" stop-opacity="0.20"/><stop offset="1" stop-color="#0B7A75" stop-opacity="0"/></radialGradient>
+<radialGradient id="gc"><stop stop-color="#C2413A" stop-opacity="0.20"/><stop offset="1" stop-color="#C2413A" stop-opacity="0"/></radialGradient>
+<clipPath id="card"><rect width="1200" height="420" rx="26"/></clipPath>
+</defs>
+<style>
+.drift-a{animation:da 18s ease-in-out infinite alternate}
+.drift-b{animation:db 22s ease-in-out infinite alternate}
+@keyframes da{to{transform:translate(120px,50px)}}
+@keyframes db{to{transform:translate(-144px,-42px)}}
+
+.token{animation:walk 9s ease-in-out infinite}
+@keyframes walk{
+0%,10%{transform:translate(820px,164px);opacity:0}
+12%{transform:translate(902px,128px);opacity:1}
+32%,40%{transform:translate(1002px,175px);opacity:1}
+41%,44%{transform:translate(1002px,175px);opacity:0}
+45%{transform:translate(1002px,255px);opacity:1}
+66%,76%{transform:translate(902px,308px);opacity:1}
+80%,100%{transform:translate(902px,308px);opacity:0}}
+.stop{animation:stop 9s ease-in-out infinite;transform-origin:820px 218px}
+@keyframes stop{0%,78%,100%{transform:scale(1)}86%{transform:scale(1.25)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#card)">
+<rect width="1200" height="420" fill="url(#bg)"/>
+<ellipse class="drift-a" cx="216" cy="42" rx="432" ry="294" fill="url(#gv)"/>
+<ellipse class="drift-b" cx="1008" cy="386" rx="432" ry="294" fill="url(#gt)"/>
+<ellipse class="drift-a" cx="864" cy="0" rx="288" ry="210" fill="url(#gc)"/>
+<text x="64" y="104" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#0B7A75" text-anchor="start" letter-spacing="3">BIRMINGHAM, UNITED KINGDOM</text><text x="60" y="200" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="92" font-weight="750" fill="#17172B" text-anchor="start" letter-spacing="-2.5">Ibim Braide</text><rect x="64" y="228" width="74" height="7" rx="3.5" fill="#5B3FD6"/><rect x="146" y="228" width="34" height="7" rx="3.5" fill="#0B7A75"/><rect x="188" y="228" width="16" height="7" rx="3.5" fill="#C2413A"/><text x="64" y="292" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="500" fill="#51526A" text-anchor="start" >Software engineer, open-source contributor</text><text x="64" y="336" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="500" fill="#51526A" text-anchor="start" >and developer community organiser</text><line x1="902" y1="128" x2="1002" y2="181" stroke="#CBC6E3" stroke-width="3" stroke-linecap="round"/><line x1="1002" y1="249" x2="902" y2="308" stroke="#CBC6E3" stroke-width="3" stroke-linecap="round"/><line x1="820" y1="156" x2="820" y2="280" stroke="#C2413A" stroke-width="3" stroke-linecap="round" stroke-dasharray="9 9"/><g class="stop"><circle cx="820" cy="218" r="18.7" fill="#FFFFFF" stroke="#C2413A" stroke-width="3"/><path d="M812.3 210.3l15.399999999999999 15.399999999999999m0 -15.399999999999999l-15.399999999999999 15.399999999999999" stroke="#C2413A" stroke-width="3.5" stroke-linecap="round"/></g><rect x="740.0" y="85.0" width="160" height="66" rx="33.0" fill="#FFFFFF" stroke="#5B3FD6" stroke-width="3"/><text x="820" y="126.75" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="25" font-weight="600" fill="#17172B" text-anchor="middle" >idle</text><rect x="970.0" y="182.0" width="180" height="66" rx="33.0" fill="#FFFFFF" stroke="#9A5B00" stroke-width="3"/><text x="1060" y="223.75" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="25" font-weight="600" fill="#17172B" text-anchor="middle" >loading</text><rect x="740.0" y="285.0" width="160" height="66" rx="33.0" fill="#FFFFFF" stroke="#0B7A75" stroke-width="3"/><text x="820" y="326.75" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="25" font-weight="600" fill="#17172B" text-anchor="middle" >ready</text><circle class="token" r="10" fill="#17172B" opacity="0"/>
+</g>
+<rect x="1" y="1" width="1198" height="418" rx="25" fill="none" stroke="#CBC6E3" stroke-width="1.5"/>
+</svg>

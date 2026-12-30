@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 210" width="560" height="210" role="img" aria-label="Two variants of the same code compared side by side">
+<title>Two variants of the same code compared side by side</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FAF9FE"/><stop offset="1" stop-color="#EFECFB"/></linearGradient>
+<radialGradient id="gv"><stop stop-color="#5B3FD6" stop-opacity="0.20"/><stop offset="1" stop-color="#5B3FD6" stop-opacity="0"/></radialGradient>
+<radialGradient id="gt"><stop stop-color="#0B7A75" stop-opacity="0.20"/><stop offset="1" stop-color="#0B7A75" stop-opacity="0"/></radialGradient>
+<radialGradient id="gc"><stop stop-color="#C2413A" stop-opacity="0.20"/><stop offset="1" stop-color="#C2413A" stop-opacity="0"/></radialGradient>
+<clipPath id="card"><rect width="560" height="210" rx="22"/></clipPath>
+</defs>
+<style>
+.drift-a{animation:da 18s ease-in-out infinite alternate}
+.drift-b{animation:db 22s ease-in-out infinite alternate}
+@keyframes da{to{transform:translate(56px,25px)}}
+@keyframes db{to{transform:translate(-67px,-21px)}}
+.bar{animation:grow 5s ease-in-out infinite alternate;transform-origin:150px 0}
+.b2{animation-delay:-2.2s}@keyframes grow{from{transform:scaleX(.72)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#card)">
+<rect width="560" height="210" fill="url(#bg)"/>
+<ellipse class="drift-a" cx="101" cy="21" rx="202" ry="147" fill="url(#gv)"/>
+<ellipse class="drift-b" cx="470" cy="193" rx="202" ry="147" fill="url(#gt)"/>
+<ellipse class="drift-a" cx="403" cy="0" rx="134" ry="105" fill="url(#gc)"/>
+<text x="112" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="34" font-weight="700" fill="#17172B" text-anchor="middle" >A</text><rect class="bar b1" x="150" y="48" width="330" height="40" rx="10" fill="#C2413A"/><text x="112" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="34" font-weight="700" fill="#17172B" text-anchor="middle" >B</text><rect class="bar b2" x="150" y="120" width="190" height="40" rx="10" fill="#0B7A75"/>
+</g>
+<rect x="1" y="1" width="558" height="208" rx="21" fill="none" stroke="#CBC6E3" stroke-width="1.5"/>
+</svg>

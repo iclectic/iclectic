@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 210" width="560" height="210" role="img" aria-label="A pointer scanning an ordered list until it reaches the value it wants">
+<title>A pointer scanning an ordered list until it reaches the value it wants</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FAF9FE"/><stop offset="1" stop-color="#EFECFB"/></linearGradient>
+<radialGradient id="gv"><stop stop-color="#5B3FD6" stop-opacity="0.20"/><stop offset="1" stop-color="#5B3FD6" stop-opacity="0"/></radialGradient>
+<radialGradient id="gt"><stop stop-color="#0B7A75" stop-opacity="0.20"/><stop offset="1" stop-color="#0B7A75" stop-opacity="0"/></radialGradient>
+<radialGradient id="gc"><stop stop-color="#C2413A" stop-opacity="0.20"/><stop offset="1" stop-color="#C2413A" stop-opacity="0"/></radialGradient>
+<clipPath id="card"><rect width="560" height="210" rx="22"/></clipPath>
+</defs>
+<style>
+.drift-a{animation:da 18s ease-in-out infinite alternate}
+.drift-b{animation:db 22s ease-in-out infinite alternate}
+@keyframes da{to{transform:translate(56px,25px)}}
+@keyframes db{to{transform:translate(-67px,-21px)}}
+.scan{animation:scan 7s steps(1) infinite}
+@keyframes scan{0%{transform:translateX(0)}20%{transform:translateX(68px)}40%{transform:translateX(136px)}60%,100%{transform:translateX(204px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#card)">
+<rect width="560" height="210" fill="url(#bg)"/>
+<ellipse class="drift-a" cx="101" cy="21" rx="202" ry="147" fill="url(#gv)"/>
+<ellipse class="drift-b" cx="470" cy="193" rx="202" ry="147" fill="url(#gt)"/>
+<ellipse class="drift-a" cx="403" cy="0" rx="134" ry="105" fill="url(#gc)"/>
+<rect x="78" y="62" width="60" height="60" rx="10" fill="#FFFFFF" stroke="#0B7A75" stroke-width="3"/><text x="108" y="101" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" font-weight="650" fill="#17172B" text-anchor="middle" >3</text><rect x="146" y="62" width="60" height="60" rx="10" fill="#FFFFFF" stroke="#0B7A75" stroke-width="3"/><text x="176" y="101" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" font-weight="650" fill="#17172B" text-anchor="middle" >8</text><rect x="214" y="62" width="60" height="60" rx="10" fill="#FFFFFF" stroke="#0B7A75" stroke-width="3"/><text x="244" y="101" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" font-weight="650" fill="#17172B" text-anchor="middle" >13</text><rect x="282" y="62" width="60" height="60" rx="10" fill="#0B7A75" stroke="#0B7A75" stroke-width="3"/><text x="312" y="101" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" font-weight="650" fill="#FFFFFF" text-anchor="middle" >21</text><rect x="350" y="62" width="60" height="60" rx="10" fill="#FFFFFF" stroke="#0B7A75" stroke-width="3"/><text x="380" y="101" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" font-weight="650" fill="#17172B" text-anchor="middle" >34</text><rect x="418" y="62" width="60" height="60" rx="10" fill="#FFFFFF" stroke="#0B7A75" stroke-width="3"/><text x="448" y="101" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" font-weight="650" fill="#17172B" text-anchor="middle" >55</text><path class="scan" d="M108 134l13 22h-26z" fill="#C2413A"/>
+</g>
+<rect x="1" y="1" width="558" height="208" rx="21" fill="none" stroke="#CBC6E3" stroke-width="1.5"/>
+</svg>
